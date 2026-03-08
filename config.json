@@ -1,0 +1,5 @@
+{
+    "token": "YOUR_BOT_TOKEN_HERE",
+    "prefix": "!",
+    "ownerId": "YOUR_DISCORD_ID"
+}
