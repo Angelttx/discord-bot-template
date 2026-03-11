@@ -38,6 +38,6 @@ MIT
 
 This is the free version. Get the full version with more features:
 
-[Buy on Gumroad - 9](https://haualand.gumroad.com/l/discord-bot-pro)
+[Buy on Gumroad - 9](https://geir30.gumroad.com/l/discord-bot-pro)
 
 ---
